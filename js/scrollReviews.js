@@ -10,7 +10,6 @@
 
 
 window.addEventListener("load", function (event) {
-
     let loading = false;  // Ensures only 1 event fires at a time
     let debounce;
 

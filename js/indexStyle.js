@@ -6,13 +6,12 @@
  * Applies custom style to index.php
  */
 window.addEventListener("load", function (event) {
-
     fetch("style.php")
         .then(response => response.json())
         .then(success)
         .catch(error => console.error("Fetch error:", error));
 
-    function success(styleArr){
+    function success(styleArr) {
         let body = document.body;
         let content = document.getElementById("content");
         let textbox1 = document.getElementById("user-intro");
@@ -26,10 +25,10 @@ window.addEventListener("load", function (event) {
         textbox1.style["background-color"] = styleArr["textbox"];
         textbox2.style["background-color"] = styleArr["textbox"];
         textbox3.style["background-color"] = styleArr["textbox"];
-        for(let i = 0; i < headers.length; i++) {
+        for (let i = 0; i < headers.length; i++) {
             headers[i].style.color = styleArr["text"];
         }
-        for(let i = 1; i < pars.length; i++) {
+        for (let i = 1; i < pars.length; i++) {
             pars[i].style.color = styleArr["text"];
         }
     }

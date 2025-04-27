@@ -6,7 +6,6 @@
  * Applies custom style to index.php but accounts for extra form Admins have
  */
 window.addEventListener("load", function (event) {
-
     fetch("style.php")
         .then(response => response.json())
         .then(success)

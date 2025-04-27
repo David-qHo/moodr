@@ -7,8 +7,6 @@
  */
 
 window.addEventListener("load", function (event) {
-
-
     fetch("style.php")
         .then(response => response.json())
         .then(success)
@@ -18,7 +16,6 @@ window.addEventListener("load", function (event) {
         let body = document.body;
         let content = document.getElementById("content");
         let textbox1 = document.querySelectorAll(".review-content");
-        //let textbox2 = document.getElementById("make-post");
         let textbox3 = document.querySelectorAll(".triangle");
         let headers = document.getElementsByTagName("h1");
         let pars = document.getElementsByTagName("p");
@@ -31,7 +28,6 @@ window.addEventListener("load", function (event) {
         textbox3.forEach(elm => {
             elm.style.borderRight = "20px solid " + styleArr["textbox"];
         });
-        //textbox2.style["background-color"] = styleArr["textbox"];
         headers[0].style.color = styleArr["textbox"];
         for(let i = 1; i < headers.length; i++) {
             headers[i].style.color = styleArr["text"];

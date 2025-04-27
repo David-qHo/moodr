@@ -9,7 +9,6 @@
  */
 
 window.addEventListener("load", function (event) {
-
     let loading = false;  // Ensures only 1 event fires at a time
     let debounce;
 
@@ -186,9 +185,6 @@ window.addEventListener("load", function (event) {
 
             let confirm = content.querySelector(".confirm-button"); // Get confirm button inside this div
             let cancel = content.querySelector(".cancel-button");   // Get cancel button inside this div
-
-            // console.log(cancel);
-            // console.log(confirm);
 
             /** 
              * Delete review tied to this element 

@@ -7,7 +7,6 @@
  */
 
 window.addEventListener("load", function (event) {
-
     //when user makes a post it refreshes the color scheme
     let submit = document.getElementById("submit");
 

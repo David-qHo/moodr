@@ -6,7 +6,6 @@
  * Implements hamburger NAV events
  */
 window.addEventListener("load",function(event){ 
-
     let hamDiv = document.getElementById("hamburger");  // Get main hamburger div
 
     let hamImg = hamDiv.querySelector("img");          // Get hamburger img

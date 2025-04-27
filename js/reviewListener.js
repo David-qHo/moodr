@@ -9,12 +9,10 @@
  */
 
 window.addEventListener("load",function(event){ 
-
     let myform = document.getElementById("make-review-form");
     let rangeSlider = document.getElementById("review-score");
     let rangeField = document.getElementById("score-field");
     let errorField = document.getElementById("review-fail");               // Review creation error field
-
 
     let reviewOpenButton = document.getElementById("make-post-button");  // Open review form button
     let reviewCloseButton = document.getElementById("close-post-img");   // Close review form button
@@ -32,7 +30,6 @@ window.addEventListener("load",function(event){
         reviewOpenButton.style.display = "flex";  // Make create review 'button' visible
 
     });
-
 
     /** 
      * Handle submitting AJAX request 
@@ -67,11 +64,6 @@ window.addEventListener("load",function(event){
         formData.append('msg',msg);         //Append review  body
         formData.append('score',score);     //Append review score
         formData.append('image', file);     //Append image under name 'image'
-
-        // Debugging, view items inside formData 
-        // for (let [key, value] of formData.entries()) {
-        //     console.log(key,value);
-        // }
 
 
         // console.log(file);
@@ -154,7 +146,6 @@ window.addEventListener("load",function(event){
 
 
         // Construct DOM Tree
-        // element.appendChild(reviewDiv);
         element.insertBefore(reviewDiv,element.children[1]);  // Insert before second child
                                                                // First child is an error div
 
@@ -172,7 +163,6 @@ window.addEventListener("load",function(event){
             reviewImgDiv.classList.add("review-img");
             reviewBodyDiv.appendChild(reviewImgDiv);
             reviewImgDiv.innerHTML = "<img src = " + review.img + ">";  // Render review image
-            // console.log(review.img);
         }
 
         reviewBodyDiv.appendChild(reviewTextDiv);
@@ -238,9 +228,6 @@ window.addEventListener("load",function(event){
             let confirm = content.querySelector(".confirm-button"); // Get confirm button inside this div
             let cancel = content.querySelector(".cancel-button");   // Get cancel button inside this div
 
-            // console.log(cancel);
-            // console.log(confirm);
-
             /** 
              * Delete review tied to this element 
              */
@@ -286,7 +273,6 @@ window.addEventListener("load",function(event){
             }
 
         }
-        // console.log(toDelete);
     }
 
 

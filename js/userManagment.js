@@ -10,8 +10,6 @@
 
 window.addEventListener("load", function (event) {
     let users = document.getElementById("table");
-
-    
     // Event listener for trash icon clicks
     users.addEventListener("click", function (event) {
         let deleteUser = event.target.closest(".delete-user");
@@ -190,10 +188,6 @@ window.addEventListener("load", function (event) {
     });
 
     function success(text){ 
-        // console.log(text);
-
-        
-
         //resets all to original color
         body.style["background-color"] = primaryColor;
         content.style["background-color"] = secondaryColor;
