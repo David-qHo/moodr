@@ -4,7 +4,8 @@
  * Created: March, 2025
  * Submitted: April 26th, 2025
  * Description: php file for 1XD3, Final Delivery.
- * Houses administration permissions
+ * Main Administration page, place where Admins can ban users, make admins,
+ * and create custom styles
  */
 session_start();
 ?>
