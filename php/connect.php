@@ -9,8 +9,8 @@
 try {
     $dbh = new PDO(
         "mysql:host=localhost;dbname=hod12_db",
-        "root",
-        ""
+        "hod12_local",
+        "I+6X!s%Q"
     );
 } catch (Exception $e) {
     die("ERROR: Couldn't connect. {$e->getMessage()}");
